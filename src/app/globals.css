@@ -69,6 +69,11 @@
 }
 
 /* Scroll reveal — only hides content once JS has confirmed it can show it again */
+/* iOS Safari gives date inputs an intrinsic width and centred text; keep them in line with the other fields */
+.date-input { min-height: 3.125rem; }
+.date-input::-webkit-date-and-time-value { text-align: left; min-height: 1.5em; }
+.date-input::-webkit-datetime-edit { padding: 0; }
+
 .js [data-reveal] {
   opacity: 0;
   transform: translateY(24px);

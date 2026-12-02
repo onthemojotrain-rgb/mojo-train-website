@@ -54,7 +54,7 @@ export default function BookingForm({ dict }: { dict: Dictionary }) {
   const req = <span className="text-bone/60" aria-hidden="true"> *</span>;
 
   return (
-    <form onSubmit={submit(hasWhatsApp ? "whatsapp" : "email")} noValidate className="grid gap-5 sm:grid-cols-2" aria-describedby="form-status">
+    <form onSubmit={submit(hasWhatsApp ? "whatsapp" : "email")} noValidate className="grid grid-cols-[minmax(0,1fr)] gap-5 sm:grid-cols-2" aria-describedby="form-status">
       <div>
         <label htmlFor="bf-name" className={label}>{t.name}{req}</label>
         <input id="bf-name" name="name" autoComplete="name" required aria-required="true" value={f.name} onChange={set("name")} className={input}
@@ -74,7 +74,7 @@ export default function BookingForm({ dict }: { dict: Dictionary }) {
       </div>
       <div>
         <label htmlFor="bf-date" className={label}>{t.date}</label>
-        <input id="bf-date" name="date" type="date" value={f.date} onChange={set("date")} className={`${input} [color-scheme:dark]`} />
+        <input id="bf-date" name="date" type="date" value={f.date} onChange={set("date")} className={`${input} date-input min-w-0 appearance-none [color-scheme:dark]`} />
       </div>
       <div className="sm:col-span-2">
         <label htmlFor="bf-location" className={label}>{t.location}</label>
