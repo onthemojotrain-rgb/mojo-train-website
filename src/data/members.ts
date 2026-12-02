@@ -44,27 +44,27 @@ export const members: Member[] = [
     },
   },
   {
-    slug: "alex",
-    name: "Alex",
-    role: { en: "Guitar", es: "Guitarra" },
-    photo: "/images/photos/guitar-vintage-purple.jpg",
-    photoAlt: { en: "Mojo Train guitarist playing a sunburst Stratocaster", es: "Guitarrista de Mojo Train tocando una Stratocaster sunburst" },
-    bio: {
-      en: "Old-school tone and taste. Every note counts — stinging leads, deep-pocket rhythm and years of blues in the fingers.",
-      es: "Tono y gusto de la vieja escuela. Cada nota cuenta — solos punzantes, ritmo con mucho groove y años de blues en los dedos.",
-    },
-  },
-  {
     slug: "mauro",
     name: "Mauro",
     namePlate: "/images/brand/name-mauro.png",
     plateSize: [535, 141],
-    role: { en: "Guitar", es: "Guitarra" },
+    role: { en: "Lead guitar", es: "Guitarra solista" },
     photo: "/images/photos/guitar-curly-amber.jpg",
     photoAlt: { en: "Mojo Train guitarist under amber stage lights", es: "Guitarrista de Mojo Train bajo luces ámbar" },
     bio: {
-      en: "Texas fire and Chicago bite. Trades solos, lays down the shuffle and makes the Strat sing when the night heats up.",
-      es: "Fuego de Texas y mordida de Chicago. Se reparte los solos, sostiene el shuffle y hace cantar la Strat cuando la noche se calienta.",
+      en: "Texas fire and Chicago bite. Takes the solos, cuts through the shuffle and makes the Strat sing when the night heats up.",
+      es: "Fuego de Texas y mordida de Chicago. Se encarga de los solos, afila el shuffle y hace cantar la Strat cuando la noche se calienta.",
+    },
+  },
+  {
+    slug: "alex",
+    name: "Alex",
+    role: { en: "Rhythm guitar", es: "Guitarra rítmica" },
+    photo: "/images/photos/guitar-vintage-purple.jpg",
+    photoAlt: { en: "Mojo Train guitarist playing a sunburst Stratocaster", es: "Guitarrista de Mojo Train tocando una Stratocaster sunburst" },
+    bio: {
+      en: "Old-school tone and taste. The rhythm behind the train — chunky shuffles, deep-pocket chords and years of blues in the fingers.",
+      es: "Tono y gusto de la vieja escuela. El ritmo que empuja el tren — shuffles con cuerpo, acordes con mucho groove y años de blues en los dedos.",
     },
   },
   {
