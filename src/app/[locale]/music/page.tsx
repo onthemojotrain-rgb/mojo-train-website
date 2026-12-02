@@ -28,8 +28,9 @@ export default async function MusicPage({ params }: { params: Promise<{ locale: 
               <p className="mt-2 text-smoke italic">{g.description[locale]}</p>
               <Ornament className="mt-4" />
               <ol className="mt-6">
-                {g.songs.map((s, i) => (
-                  <li key={s.title} className="flex items-baseline gap-4 border-b border-gold/20 py-3.5">
+                {/* Teaser: three songs per style fading out (100% → 60% → 20%), dividing lines included */}
+                {g.songs.slice(0, 3).map((s, i) => (
+                  <li key={s.title} className={`flex items-baseline gap-4 border-b border-gold/20 py-3.5 ${["opacity-100", "opacity-60", "opacity-20"][i]}`}>
                     <span className="w-6 shrink-0 font-poster text-xs text-gold">{String(i + 1).padStart(2, "0")}</span>
                     <span className="flex flex-1 flex-wrap items-baseline justify-between gap-x-4">
                       <span className="font-display text-xl text-bone">{s.title}</span>
