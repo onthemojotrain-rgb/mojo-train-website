@@ -21,14 +21,8 @@ export type Video = {
 
 export const videos: Video[] = [
   {
-    youtubeId: "Xl05hMRec1s",
+    youtubeId: "7PEGFusDOAs",
     vertical: true,
-    title: { en: "Live at Golden Gusto, La Cala de Mijas", es: "En directo en Golden Gusto, La Cala de Mijas" },
-  },
-  {
-    instagramId: "DgYL9SBs7yi",
-    vertical: true,
-    poster: "/images/videos/ig-DgYL9SBs7yi.jpg",
     title: { en: "Mojo Train live", es: "Mojo Train en directo" },
   },
 ];
