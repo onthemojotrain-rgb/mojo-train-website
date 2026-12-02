@@ -27,7 +27,7 @@ export const members: Member[] = [
     photoAlt: { en: "Mojo Train’s singer at a vintage microphone", es: "El cantante de Mojo Train ante un micrófono vintage" },
     bio: {
       en: "The voice up front — gravel, grit and a showman’s swagger. Sets the tone from the first count-in and doesn’t let the room sit still.",
-      es: "La voz al frente — grava, garra y actitud de showman. Marca el tono desde la primera cuenta y no deja que la sala se quede quieta.",
+      es: "La voz al frente — rasgada, con garra y actitud de showman. Marca el tono desde la primera cuenta y no deja que la sala se quede quieta.",
     },
   },
   {
