@@ -23,6 +23,6 @@ export const videos: Video[] = [
   {
     youtubeId: "7PEGFusDOAs",
     vertical: true,
-    title: { en: "Mojo Train live", es: "Mojo Train en directo" },
+    title: { en: "Mojo Train Promo Video", es: "Vídeo promocional de Mojo Train" },
   },
 ];
