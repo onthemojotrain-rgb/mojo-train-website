@@ -64,7 +64,7 @@ const es: Dictionary = {
     introEyebrow: "Pasajeros al tren",
     introTitle: "Con el mojo encendido",
     introText:
-      "Mojo Train es una banda de blues de Málaga con una misión sencilla: que la sala no pare de moverse. Tocamos la música de Muddy Waters, Little Walter, los Kings y Stevie Ray Vaughan — con garra, swing y mucho sudor — en clubs, festivales, fiestas privadas y para cualquiera que piense que un viernes por la noche necesita buen ritmo.",
+      "Mojo Train es una banda de blues de Málaga con una misión sencilla: que la sala no pare de moverse. Tocamos la música de Muddy Waters, Little Walter, los Kings y Stevie Ray Vaughan — con garra, swing y mucho sudor — en clubs, festivales, fiestas privadas y para cualquiera que piense que la noche necesita buen ritmo.",
     upcomingEyebrow: "De gira",
     upcomingTitle: "Próximas paradas",
     noConcerts: "Pronto anunciaremos nuevas fechas. Síguenos o escríbenos para llevar el tren a tu ciudad.",
