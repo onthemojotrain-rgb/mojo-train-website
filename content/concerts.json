@@ -34,5 +34,17 @@
     "price": { "en": "", "es": "" },
     "notes": { "en": "", "es": "" },
     "status": "confirmed"
+  },
+  {
+    "id": "2026-10-24-fuengirola",
+    "date": "2026-10-24",
+    "time": "21:00",
+    "venue": "Plaza de Toros",
+    "city": "Fuengirola",
+    "address": "",
+    "ticketUrl": "",
+    "price": { "en": "", "es": "" },
+    "notes": { "en": "", "es": "" },
+    "status": "confirmed"
   }
 ]
