@@ -1,0 +1,38 @@
+[
+  {
+    "id": "2026-12-18-fuengirola",
+    "date": "2026-12-18",
+    "time": "20:00",
+    "venue": "Groove Bar",
+    "city": "Fuengirola",
+    "address": "",
+    "ticketUrl": "",
+    "price": { "en": "", "es": "" },
+    "notes": { "en": "", "es": "" },
+    "status": "confirmed"
+  },
+  {
+    "id": "2027-02-28-benalmadena",
+    "date": "2027-02-28",
+    "time": "18:30",
+    "venue": "Bar de Las Motos",
+    "city": "Benalmádena",
+    "address": "",
+    "ticketUrl": "",
+    "price": { "en": "", "es": "" },
+    "notes": { "en": "", "es": "" },
+    "status": "confirmed"
+  },
+  {
+    "id": "2026-11-27-la-cala-de-mijas",
+    "date": "2026-11-27",
+    "time": "21:30",
+    "venue": "El Gusto (Golden Gusto)",
+    "city": "La Cala de Mijas",
+    "address": "",
+    "ticketUrl": "",
+    "price": { "en": "", "es": "" },
+    "notes": { "en": "", "es": "" },
+    "status": "confirmed"
+  }
+]
