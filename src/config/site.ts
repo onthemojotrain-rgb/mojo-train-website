@@ -25,7 +25,7 @@ export const siteConfig = {
   social: {
     instagram: "https://www.instagram.com/onthemojotrain",
     facebook: "https://www.facebook.com/onthemojotrain",
-    youtube: "",
+    youtube: "https://www.youtube.com/@onthemojotrain",
     spotify: "",
     tiktok: "",
   },
