@@ -20,7 +20,6 @@ export const routes = {
   members: "/members",
   concerts: "/concerts",
   gallery: "/gallery",
-  music: "/music",
   contact: "/contact",
 } as const;
 export type RouteKey = keyof typeof routes;

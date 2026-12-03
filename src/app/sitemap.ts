@@ -8,7 +8,6 @@ const priority: Record<RouteKey, number> = {
   contact: 0.8,
   about: 0.7,
   members: 0.6,
-  music: 0.6,
   gallery: 0.6,
 };
 

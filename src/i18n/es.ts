@@ -32,7 +32,6 @@ const es: Dictionary = {
     members: "Músicos",
     concerts: "Conciertos",
     gallery: "Galería",
-    music: "Música",
     contact: "Contacto",
     book: "Contratar",
   },
@@ -43,7 +42,6 @@ const es: Dictionary = {
     learnMore: "Nuestra historia",
     meetTheBand: "Conoce a la banda",
     viewGallery: "Ver la galería",
-    fullRepertoire: "Repertorio completo",
     tickets: "Entradas",
     moreInfo: "Más info",
     freeEntry: "Entrada libre",
@@ -70,10 +68,6 @@ const es: Dictionary = {
     noConcerts: "Pronto anunciaremos nuevas fechas. Síguenos o escríbenos para llevar el tren a tu ciudad.",
     bandEyebrow: "La tripulación",
     bandTitle: "Seis a bordo",
-    repertoireEyebrow: "En el setlist",
-    repertoireTitle: "Clásicos con barro en las botas",
-    repertoireText:
-      "Desde doce compases lentos que queman a fuego lento hasta jump-blues que llena la pista — clásicos tocados como hay que tocarlos: fuerte, en directo y con el alma.",
     ctaEyebrow: "Contratación",
     ctaTitle: "Sube el tren a tu escenario",
     ctaText:
@@ -135,19 +129,6 @@ const es: Dictionary = {
     videosHeading: "Vídeos",
     noVideos: "Los vídeos en directo están en camino. Suscríbete en YouTube para no perdértelos.",
     subscribe: "Visita nuestro YouTube",
-  },
-  music: {
-    title: "Música y Repertorio",
-    metaDescription:
-      "Repertorio de Mojo Train: blues de Chicago, blues del Delta, shuffles de Texas y clásicos del jump blues, en directo en Málaga.",
-    eyebrow: "Música",
-    heading: "Música y Repertorio",
-    lead:
-      "Un repertorio para bailar, escuchar y aullar a coro. Adaptamos cada setlist a la sala — aquí tienes una muestra de lo que tocamos.",
-    listen: "Escucha y síguenos",
-    customTitle: "¿Necesitas algo especial?",
-    customText:
-      "¿El primer baile, la canción favorita del cumpleañero o una noche entera de blues lento? Pregúntanos — montamos el repertorio a medida de tu evento.",
   },
   contact: {
     title: "Contacto y Contratación",

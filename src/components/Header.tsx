@@ -8,7 +8,7 @@ import { href, type Locale, type RouteKey } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/en";
 import { CloseIcon } from "./Icons";
 
-const NAV: RouteKey[] = ["about", "members", "concerts", "gallery", "music", "contact"];
+const NAV: RouteKey[] = ["about", "members", "concerts", "gallery", "contact"];
 
 export default function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const pathname = usePathname();

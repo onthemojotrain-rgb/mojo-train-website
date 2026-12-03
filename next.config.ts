@@ -6,6 +6,10 @@ const nextConfig: NextConfig = {
     formats: ["image/avif", "image/webp"],
     remotePatterns: [{ protocol: "https", hostname: "i.ytimg.com", pathname: "/vi/**" }],
   },
+  async redirects() {
+    // The music/repertoire page was removed; send old links to the home page
+    return [{ source: "/:locale(en|es)/music", destination: "/:locale", permanent: true }];
+  },
   async headers() {
     return [
       {

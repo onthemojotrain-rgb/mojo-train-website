@@ -7,7 +7,6 @@ import { ArrowIcon } from "@/components/Icons";
 import JsonLd from "@/components/JsonLd";
 import { ButtonLink, Eyebrow, SectionHeading } from "@/components/ui";
 import { members } from "@/data/members";
-import { repertoire } from "@/data/repertoire";
 import { getDictionary, href, type Locale } from "@/i18n";
 import { getUpcomingConcerts } from "@/lib/concerts";
 import { concertJsonLd } from "@/lib/seo";
@@ -20,7 +19,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
   const dict = getDictionary(locale);
   const t = dict.home;
   const upcoming = getUpcomingConcerts(3);
-  const songs = repertoire.flatMap((g) => g.songs).slice(0, 8);
 
   return (
     <>
@@ -157,35 +155,6 @@ export default async function HomePage({ params }: { params: Promise<{ locale: L
               {dict.common.meetTheBand} <ArrowIcon width={18} height={18} />
             </ButtonLink>
           </div>
-        </div>
-      </section>
-
-      {/* ── Repertoire teaser ────────────────────────────────── */}
-      <section className="relative isolate overflow-hidden border-y border-gold/20 py-24 lg:py-32">
-        <Image src="/images/photos/guitar-curly-amber.jpg" alt="" fill sizes="100vw" className="-z-20 object-cover object-[50%_25%] opacity-25" />
-        <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ink via-ink/90 to-ink/60" />
-        <div className="mx-auto grid max-w-7xl gap-12 px-4 sm:px-6 lg:grid-cols-2">
-          <div>
-            <SectionHeading eyebrow={t.repertoireEyebrow} title={t.repertoireTitle}>
-              <p>{t.repertoireText}</p>
-            </SectionHeading>
-            <div className="mt-8" data-reveal>
-              <ButtonLink href={href(locale, "music")} variant="ghost">
-                {dict.common.fullRepertoire} <ArrowIcon width={18} height={18} />
-              </ButtonLink>
-            </div>
-          </div>
-          <ol className="grid content-center gap-x-8 sm:grid-cols-2" data-reveal>
-            {songs.map((s, i) => (
-              <li key={s.title} className="flex items-baseline gap-4 border-b border-gold/20 py-3">
-                <span className="font-poster text-xs text-gold">{String(i + 1).padStart(2, "0")}</span>
-                <span>
-                  <span className="block font-display text-xl text-bone">{s.title}</span>
-                  <span className="text-sm text-smoke">{s.artist}</span>
-                </span>
-              </li>
-            ))}
-          </ol>
         </div>
       </section>
 

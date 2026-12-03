@@ -30,7 +30,6 @@ const en = {
     members: "Members",
     concerts: "Concerts",
     gallery: "Gallery",
-    music: "Music",
     contact: "Contact",
     book: "Book us",
   },
@@ -41,7 +40,6 @@ const en = {
     learnMore: "Our story",
     meetTheBand: "Meet the band",
     viewGallery: "View the gallery",
-    fullRepertoire: "Full repertoire",
     tickets: "Tickets",
     moreInfo: "More info",
     freeEntry: "Free entry",
@@ -68,10 +66,6 @@ const en = {
     noConcerts: "New dates coming soon. Follow us or get in touch to bring the train to your town.",
     bandEyebrow: "The crew",
     bandTitle: "Six on the train",
-    repertoireEyebrow: "On the setlist",
-    repertoireTitle: "Standards with dirt under their nails",
-    repertoireText:
-      "From slow-burning twelve-bars to jump-blues that fills the dance floor — classic songs played the way they were meant to be played: loud, live and from the heart.",
     ctaEyebrow: "Bookings",
     ctaTitle: "Bring the train to your stage",
     ctaText:
@@ -133,19 +127,6 @@ const en = {
     videosHeading: "Videos",
     noVideos: "Live videos are on the way. Subscribe on YouTube so you don’t miss them.",
     subscribe: "Visit our YouTube",
-  },
-  music: {
-    title: "Music & Repertoire",
-    metaDescription:
-      "Mojo Train’s repertoire: Chicago blues, Delta blues, Texas shuffles and jump blues standards, played live in Málaga.",
-    eyebrow: "Music",
-    heading: "Music & Repertoire",
-    lead:
-      "A set built for dancing, listening and howling along. We tailor every setlist to the room — here’s a taste of what we play.",
-    listen: "Listen & follow",
-    customTitle: "Need something special?",
-    customText:
-      "First dance, a favourite song for the birthday boy, or a full night of slow blues? Ask us — we’ll build the set around your event.",
   },
   contact: {
     title: "Contact & Bookings",
