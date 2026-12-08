@@ -38,7 +38,7 @@ const es: Dictionary = {
   },
   common: {
     bookNow: "Contrata a la banda",
-    bookWhatsApp: "Reserva por WhatsApp",
+    bookWhatsApp: "Contratar por WhatsApp",
     chatWhatsApp: "Chatear en WhatsApp",
     seeAllConcerts: "Todas las fechas",
     learnMore: "Nuestra historia",
