@@ -15,10 +15,9 @@ export const siteConfig = {
   region: "Andalucía",
   country: "ES",
 
-  // WhatsApp is hidden while these are empty (booking buttons go to the contact form / email instead).
-  // To switch it on, fill in e.g. whatsapp: "34612345678" (digits only) and phoneDisplay: "+34 612 345 678".
-  whatsapp: "",
-  phoneDisplay: "",
+  // WhatsApp Business number. Set both to "" to hide WhatsApp (booking buttons then go to the contact form / email).
+  whatsapp: "34644278609", // digits only, with country code
+  phoneDisplay: "+34 644 27 86 09",
   email: "music@onthemojotrain.com",
 
   // TODO: replace with the band's real profile URLs. Leave a value as "" to hide that icon.

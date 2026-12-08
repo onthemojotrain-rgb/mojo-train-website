@@ -9,7 +9,7 @@ const shell =
 const label = "hidden font-poster text-sm uppercase tracking-[0.16em] sm:inline";
 
 /**
- * Floating booking button on every page: WhatsApp when a number is set in
+ * Floating chat button on every page (for questions): WhatsApp when a number is set in
  * src/config/site.ts, otherwise a link to the contact & booking page.
  */
 export default function WhatsAppButton({ locale, dict }: { locale: Locale; dict: Dictionary }) {
@@ -23,15 +23,15 @@ export default function WhatsAppButton({ locale, dict }: { locale: Locale; dict:
   }
   return (
     <a
-      href={whatsappLink(dict.common.whatsappMessage)}
+      href={whatsappLink(dict.common.questionMessage)}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label={dict.a11y.whatsapp}
+      aria-label={dict.a11y.chatWhatsApp}
       className={`${shell} bg-[#1f9e4f] text-white hover:bg-[#178a43]`}
     >
       <span className="absolute inset-0 -z-10 animate-ping rounded-full bg-[#1f9e4f]/40 [animation-duration:3s]" aria-hidden="true" />
       <WhatsAppIcon width={26} height={26} />
-      <span className={label}>{dict.common.bookWhatsApp}</span>
+      <span className={label}>{dict.common.chatWhatsApp}</span>
     </a>
   );
 }

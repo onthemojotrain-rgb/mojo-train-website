@@ -21,6 +21,7 @@ const es: Dictionary = {
     mainNav: "Navegación principal",
     switchLanguage: "Switch to English",
     whatsapp: "Contrata a Mojo Train por WhatsApp",
+    chatWhatsApp: "Chatea con Mojo Train por WhatsApp",
     close: "Cerrar",
     previous: "Foto anterior",
     next: "Foto siguiente",
@@ -38,6 +39,7 @@ const es: Dictionary = {
   common: {
     bookNow: "Contrata a la banda",
     bookWhatsApp: "Reserva por WhatsApp",
+    chatWhatsApp: "Chatear en WhatsApp",
     seeAllConcerts: "Todas las fechas",
     learnMore: "Nuestra historia",
     meetTheBand: "Conoce a la banda",
@@ -50,6 +52,7 @@ const es: Dictionary = {
     sample: "Fecha de ejemplo",
     photoCredit: "Fotografía",
     whatsappMessage: "¡Hola Mojo Train! Me gustaría información para contratar a la banda.",
+    questionMessage: "Hola Mojo Train, tengo una pregunta...",
     getDirections: "Cómo llegar",
     emailUs: "Escríbenos",
   },
