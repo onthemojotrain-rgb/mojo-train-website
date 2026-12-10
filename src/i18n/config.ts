@@ -21,6 +21,7 @@ export const routes = {
   concerts: "/concerts",
   gallery: "/gallery",
   contact: "/contact",
+  pressKit: "/press-kit",
 } as const;
 export type RouteKey = keyof typeof routes;
 

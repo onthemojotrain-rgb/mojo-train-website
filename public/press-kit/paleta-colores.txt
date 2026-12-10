@@ -1,0 +1,27 @@
+MOJO TRAIN · PALETA DE COLORES
+
+Negro
+  HEX #0A121B
+  RGB 10, 18, 27
+  CMYK aprox. 63, 33, 0, 89
+  Uso: Fondos, textos
+
+Dorado envejecido
+  HEX #9B7538
+  RGB 155, 117, 56
+  CMYK aprox. 0, 25, 64, 39
+  Uso: Arcos del logo, líneas, ribetes
+
+Corcho / dorado claro
+  HEX #CAA679
+  RGB 202, 166, 121
+  CMYK aprox. 0, 18, 40, 21
+  Uso: Acentos, botones
+
+Blanco hueso
+  HEX #FAF7F0
+  RGB 250, 247, 240
+  CMYK aprox. 0, 1, 4, 2
+  Uso: Letras sobre oscuro, fondos claros
+
+Los valores CMYK son una conversión aproximada. Para imprenta, pedir prueba de color.

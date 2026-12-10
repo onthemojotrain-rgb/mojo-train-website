@@ -9,6 +9,7 @@ const priority: Record<RouteKey, number> = {
   about: 0.7,
   members: 0.6,
   gallery: 0.6,
+  pressKit: 0.4,
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {

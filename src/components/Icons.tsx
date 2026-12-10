@@ -73,3 +73,19 @@ export const ChevronIcon = (p: P) => (
     <path d="m9 6 6 6-6 6" />
   </svg>
 );
+export const DownloadIcon = (p: P) => (
+  <svg {...base} fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" {...p}>
+    <path d="M12 3v12m0 0-5-5m5 5 5-5M4 19h16" />
+  </svg>
+);
+export const CopyIcon = (p: P) => (
+  <svg {...base} fill="none" stroke="currentColor" strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round" {...p}>
+    <rect x="9" y="9" width="11" height="11" rx="1.5" />
+    <path d="M5 15V5.5A1.5 1.5 0 0 1 6.5 4H15" />
+  </svg>
+);
+export const CheckIcon = (p: P) => (
+  <svg {...base} fill="none" stroke="currentColor" strokeWidth={2} strokeLinecap="round" strokeLinejoin="round" {...p}>
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </svg>
+);

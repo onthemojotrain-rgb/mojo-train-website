@@ -7,7 +7,7 @@ import { MailIcon, PinIcon, WhatsAppIcon } from "./Icons";
 import SocialLinks from "./SocialLinks";
 import { Ornament } from "./ui";
 
-const LINKS: RouteKey[] = ["home", "about", "members", "concerts", "gallery", "contact"];
+const LINKS: RouteKey[] = ["home", "about", "members", "concerts", "gallery", "contact", "pressKit"];
 
 export default function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   return (

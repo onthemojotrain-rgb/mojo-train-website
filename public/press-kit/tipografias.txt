@@ -1,0 +1,15 @@
+MOJO TRAIN · TIPOGRAFÍAS
+
+Logotipo
+  El logotipo "MojoTrain" es un dibujo propio. No se reescribe con ninguna fuente: usar siempre los archivos de la carpeta 01 Logotipo.
+
+Titulares
+  Rakkas (Google Fonts, licencia libre SIL OFL)
+  https://fonts.google.com/specimen/Rakkas
+
+Textos, etiquetas y botones
+  Oswald (Google Fonts, licencia libre SIL OFL)
+  https://fonts.google.com/specimen/Oswald
+  Etiquetas en mayúsculas con espaciado amplio, como en la web.
+
+Son las mismas tipografías de onthemojotrain.com.
