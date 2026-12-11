@@ -1,5 +1,17 @@
 [
   {
+    "id": "2027-06-05-malaga",
+    "date": "2027-06-05",
+    "time": "",
+    "venue": "ZZ Pub",
+    "city": "Málaga",
+    "address": "",
+    "ticketUrl": "",
+    "price": { "en": "", "es": "" },
+    "notes": { "en": "", "es": "" },
+    "status": "confirmed"
+  },
+  {
     "id": "2026-12-18-fuengirola",
     "date": "2026-12-18",
     "time": "20:00",
