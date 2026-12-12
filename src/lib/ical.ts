@@ -157,7 +157,8 @@ export function busyDatesFromIcs(ics: string, from: string, horizon: string): st
   for (const { uid, props } of events) {
     const get = (n: string) => props.find((p) => p.name === n);
     if (get("STATUS")?.value.toUpperCase() === "CANCELLED") continue;
-    if (get("TRANSP")?.value.toUpperCase() === "TRANSPARENT") continue; // marked "Free" in Google Calendar
+    // "Free"/"Busy" (TRANSP) is ignored on purpose: Google marks all-day events "Free" by default,
+    // and in a dedicated "unavailable" calendar every event means the band is busy.
     const ds = get("DTSTART");
     const start = ds && parseStamp(ds.value, ds.params);
     if (!start) continue;

@@ -8,7 +8,7 @@ import { addMonths, busyDatesFromIcs, todayInSpain } from "./ical";
  *  1. Every upcoming, non-cancelled concert in content/concerts.json.
  *  2. Optionally, a Google Calendar read from its secret iCal address, set in the
  *     GOOGLE_CALENDAR_ICS_URL environment variable (server-only, never sent to the browser).
- *     Any event in that calendar blocks the whole day, except events marked "Free".
+ *     Any event in that calendar blocks the whole day (cancelled events excepted).
  *
  * Only the dates leave the server — never event names or details.
  */
