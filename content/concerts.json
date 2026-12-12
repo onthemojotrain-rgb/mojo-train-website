@@ -1,5 +1,29 @@
 [
   {
+    "id": "2027-01-23-marbella",
+    "date": "2027-01-23",
+    "time": "",
+    "venue": "Trocadero Zanzibar (Zanzibar Cocktail Society)",
+    "city": "Marbella",
+    "address": "",
+    "ticketUrl": "",
+    "price": { "en": "", "es": "" },
+    "notes": { "en": "", "es": "" },
+    "status": "confirmed"
+  },
+  {
+    "id": "2027-02-06-marbella",
+    "date": "2027-02-06",
+    "time": "",
+    "venue": "Trocadero Zanzibar (Zanzibar Cocktail Society)",
+    "city": "Marbella",
+    "address": "",
+    "ticketUrl": "",
+    "price": { "en": "", "es": "" },
+    "notes": { "en": "", "es": "" },
+    "status": "confirmed"
+  },
+  {
     "id": "2027-06-05-malaga",
     "date": "2027-06-05",
     "time": "23:30",
