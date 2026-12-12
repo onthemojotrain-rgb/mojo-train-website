@@ -2,7 +2,9 @@
 
 import { useState, type FormEvent } from "react";
 import { hasWhatsApp, siteConfig, whatsappLink } from "@/config/site";
+import { localeTags, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/en";
+import DatePicker, { formatLongDate } from "./DatePicker";
 import { MailIcon, WhatsAppIcon } from "./Icons";
 
 type Fields = { name: string; contact: string; eventType: string; date: string; location: string; message: string };
@@ -12,8 +14,9 @@ const empty: Fields = { name: "", contact: "", eventType: "", date: "", location
  * Booking form with no backend: it composes the enquiry and hands it to WhatsApp or the
  * visitor's email app. Nothing is stored on a server.
  */
-export default function BookingForm({ dict }: { dict: Dictionary }) {
+export default function BookingForm({ dict, locale, busyDates = [] }: { dict: Dictionary; locale: Locale; busyDates?: string[] }) {
   const t = dict.contact.form;
+  const intl = localeTags[locale].intl;
   const [f, setF] = useState<Fields>(empty);
   const [status, setStatus] = useState<"idle" | "error" | "sent">("idle");
 
@@ -24,7 +27,7 @@ export default function BookingForm({ dict }: { dict: Dictionary }) {
       `${t.name}: ${f.name}`,
       `${t.contact}: ${f.contact}`,
       f.eventType ? `${t.eventType}: ${f.eventType}` : null,
-      f.date ? `${t.date}: ${f.date}` : null,
+      f.date ? `${t.date}: ${formatLongDate(f.date, intl)}` : null,
       f.location ? `${t.location}: ${f.location}` : null,
       "",
       f.message,
@@ -74,7 +77,15 @@ export default function BookingForm({ dict }: { dict: Dictionary }) {
       </div>
       <div>
         <label htmlFor="bf-date" className={label}>{t.date}</label>
-        <input id="bf-date" name="date" type="date" value={f.date} onChange={set("date")} className={`${input} date-input min-w-0 appearance-none [color-scheme:dark]`} />
+        <DatePicker
+          id="bf-date"
+          value={f.date}
+          onChange={(date) => setF((s) => ({ ...s, date }))}
+          busyDates={busyDates}
+          intl={intl}
+          labels={t.datePicker}
+          className={`${input} min-h-[3.125rem]`}
+        />
       </div>
       <div className="sm:col-span-2">
         <label htmlFor="bf-location" className={label}>{t.location}</label>

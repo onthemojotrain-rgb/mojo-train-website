@@ -4,7 +4,11 @@ import SocialLinks from "@/components/SocialLinks";
 import { Ornament, PageHero } from "@/components/ui";
 import { hasWhatsApp, siteConfig, whatsappLink } from "@/config/site";
 import { getDictionary, type Locale } from "@/i18n";
+import { getBusyDates } from "@/lib/availability";
 import { pageMetadata } from "@/lib/seo";
+
+// Refresh the unavailable dates (concerts + Google Calendar) every 15 minutes
+export const revalidate = 900;
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: Locale }> }) {
   const { locale } = await params;
@@ -16,6 +20,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
   const { locale } = await params;
   const dict = getDictionary(locale);
   const t = dict.contact;
+  const busyDates = await getBusyDates();
 
   return (
     <>
@@ -65,7 +70,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
         <div className="bg-ink-2 p-6 ring-1 ring-gold/25 sm:p-10" data-reveal>
           <h2 className="font-display text-3xl text-bone">{t.form.title}</h2>
           <Ornament className="mt-3 mb-8" />
-          <BookingForm dict={dict} />
+          <BookingForm dict={dict} locale={locale} busyDates={busyDates} />
         </div>
       </section>
     </>
