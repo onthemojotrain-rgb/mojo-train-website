@@ -285,7 +285,6 @@ const en = {
       title: "Request your booking",
       name: "Your name",
       venue: "Venue name",
-      town: "Town",
       date: "Event date",
       datePlaceholder: "Pick a green day in the calendar above",
       changeDate: "Change date",
@@ -297,7 +296,7 @@ const en = {
       success: "Thanks! WhatsApp should open now — just press send.",
       note: "We’ll confirm your date on WhatsApp. The booking is final once we confirm it.",
       intro: "Hi Mojo Train! I’d like to book with the end-of-year offer (€360 + VAT).",
-      msg: { name: "Name", venue: "Venue", town: "Town", date: "Date", time: "Start time" },
+      msg: { name: "Name", venue: "Venue", date: "Date", time: "Start time" },
     },
     expired: {
       title: "This offer has ended",

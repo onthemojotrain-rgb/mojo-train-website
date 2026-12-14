@@ -287,7 +287,6 @@ const es: Dictionary = {
       title: "Solicita tu reserva",
       name: "Tu nombre",
       venue: "Nombre del local",
-      town: "Población",
       date: "Fecha del evento",
       datePlaceholder: "Elige un día en verde en el calendario",
       changeDate: "Cambiar fecha",
@@ -299,7 +298,7 @@ const es: Dictionary = {
       success: "¡Gracias! WhatsApp debería abrirse ahora; solo tienes que pulsar enviar.",
       note: "Te confirmaremos la fecha por WhatsApp. La reserva es firme cuando la confirmemos.",
       intro: "¡Hola Mojo Train! Quiero reservar con la oferta de fin de año (360 € + IVA).",
-      msg: { name: "Nombre", venue: "Local", town: "Población", date: "Fecha", time: "Hora" },
+      msg: { name: "Nombre", venue: "Local", date: "Fecha", time: "Hora" },
     },
     expired: {
       title: "Esta oferta ha terminado",

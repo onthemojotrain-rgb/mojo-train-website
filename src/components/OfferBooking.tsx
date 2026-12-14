@@ -63,7 +63,7 @@ export default function OfferBooking({
   const months = useMemo(() => buildMonths(year, firstMonth, monthCount), [year, firstMonth, monthCount]);
   const [today, setToday] = useState<string | null>(null);
   const [date, setDate] = useState("");
-  const [f, setF] = useState({ name: "", venue: "", town: "", time: "", comments: "" });
+  const [f, setF] = useState({ name: "", venue: "", time: "", comments: "" });
   const [status, setStatus] = useState<"idle" | "error" | "sent">("idle");
   const formRef = useRef<HTMLDivElement>(null);
   const calendarRef = useRef<HTMLDivElement>(null);
@@ -102,7 +102,6 @@ export default function OfferBooking({
       "",
       `${t.form.msg.name}: ${f.name.trim()}`,
       `${t.form.msg.venue}: ${f.venue.trim()}`,
-      f.town.trim() ? `${t.form.msg.town}: ${f.town.trim()}` : null,
       `${t.form.msg.date}: ${formatLongDate(date, intl)}`,
       `${t.form.msg.time}: ${f.time}`,
       f.comments.trim() ? `\n${f.comments.trim()}` : null,
@@ -115,7 +114,7 @@ export default function OfferBooking({
 
   const input =
     "mt-2 block w-full rounded-sm border border-bone/15 bg-ink px-4 py-3 text-bone placeholder:text-bone/40 transition focus:border-cork focus:outline-none focus-visible:outline-none focus:ring-1 focus:ring-cork";
-  const label = "font-poster text-xs uppercase tracking-[0.2em] text-cork";
+  const label = "block font-poster text-xs uppercase tracking-[0.2em] text-cork";
   const req = <span className="text-bone/60" aria-hidden="true"> *</span>;
 
   return (
@@ -186,7 +185,7 @@ export default function OfferBooking({
       <section id="reserva" ref={formRef} aria-labelledby="reserva-title" className="mt-16 scroll-mt-24 bg-ink-2 p-6 ring-1 ring-gold/25 sm:p-10">
         <h2 id="reserva-title" className="font-display text-3xl text-bone">{t.form.title}</h2>
         <form onSubmit={submit} noValidate className="mt-8 grid grid-cols-[minmax(0,1fr)] gap-5 sm:grid-cols-2" aria-describedby="offer-status">
-          <div className="sm:col-span-2">
+          <div>
             <p className={label} id="offer-date-label">{t.form.date}{req}</p>
             <div
               className={`mt-2 flex min-h-[3.125rem] flex-wrap items-center justify-between gap-3 rounded-sm border px-4 py-3 ${
@@ -194,7 +193,7 @@ export default function OfferBooking({
               }`}
               aria-labelledby="offer-date-label"
             >
-              <span className={`first-letter:uppercase ${date ? "font-display text-xl text-bone" : "text-bone/40"}`}>
+              <span className={`first-letter:uppercase ${date ? "font-display text-xl leading-6 text-bone" : "text-bone/40"}`}>
                 {date ? formatLongDate(date, intl) : t.form.datePlaceholder}
               </span>
               <button
@@ -207,6 +206,14 @@ export default function OfferBooking({
             </div>
           </div>
           <div>
+            <label htmlFor="of-time" className={label}>{t.form.time}{req}</label>
+            <select id="of-time" value={f.time} onChange={set("time")} className={`${input} min-h-[3.125rem]`} aria-required="true"
+              aria-invalid={status === "error" && !f.time}>
+              <option value="">{t.form.timePlaceholder}</option>
+              {TIMES.map((tm) => <option key={tm} value={tm}>{tm}</option>)}
+            </select>
+          </div>
+          <div>
             <label htmlFor="of-name" className={label}>{t.form.name}{req}</label>
             <input id="of-name" autoComplete="name" value={f.name} onChange={set("name")} className={input} aria-required="true"
               aria-invalid={status === "error" && !f.name.trim()} />
@@ -215,18 +222,6 @@ export default function OfferBooking({
             <label htmlFor="of-venue" className={label}>{t.form.venue}{req}</label>
             <input id="of-venue" autoComplete="organization" value={f.venue} onChange={set("venue")} className={input} aria-required="true"
               aria-invalid={status === "error" && !f.venue.trim()} />
-          </div>
-          <div>
-            <label htmlFor="of-town" className={label}>{t.form.town}</label>
-            <input id="of-town" autoComplete="address-level2" value={f.town} onChange={set("town")} className={input} />
-          </div>
-          <div>
-            <label htmlFor="of-time" className={label}>{t.form.time}{req}</label>
-            <select id="of-time" value={f.time} onChange={set("time")} className={input} aria-required="true"
-              aria-invalid={status === "error" && !f.time}>
-              <option value="">{t.form.timePlaceholder}</option>
-              {TIMES.map((tm) => <option key={tm} value={tm}>{tm}</option>)}
-            </select>
           </div>
           <div className="sm:col-span-2">
             <label htmlFor="of-comments" className={label}>{t.form.comments}</label>
