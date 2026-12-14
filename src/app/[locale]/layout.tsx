@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import JsonLd from "@/components/JsonLd";
 import RevealObserver from "@/components/RevealObserver";
+import HideOnPaths from "@/components/HideOnPaths";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import { siteConfig } from "@/config/site";
 import { getDictionary, isLocale, locales } from "@/i18n";
@@ -60,7 +61,10 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           {children}
         </main>
         <Footer locale={locale} dict={dict} />
-        <WhatsAppButton locale={locale} dict={dict} />
+        {/* The offer landing page has its own WhatsApp booking button */}
+        <HideOnPaths paths={["/oferta-2027"]}>
+          <WhatsAppButton locale={locale} dict={dict} />
+        </HideOnPaths>
         <RevealObserver />
         <JsonLd data={musicGroupJsonLd(locale)} />
       </body>
