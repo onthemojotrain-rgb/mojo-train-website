@@ -258,7 +258,7 @@ const en = {
     eyebrow: "End-of-year offer · 2027 bookings",
     title: "Six musicians. One great live show.",
     styles: ["Blues", "Rhythm & Blues", "Blues Rock"],
-    lead: "Lock in Mojo Train for your venue in the first half of 2027 at our end-of-year rate.",
+    lead: "Book before 31 December and bring six musicians to your venue for €360.",
     cta: "Choose your date",
     price: "€360",
     perShow: "per show",

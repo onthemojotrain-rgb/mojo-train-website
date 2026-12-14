@@ -260,7 +260,7 @@ const es: Dictionary = {
     eyebrow: "Oferta de fin de año · Reservas 2027",
     title: "Seis músicos. Un gran directo.",
     styles: ["Blues", "Rhythm & Blues", "Blues Rock"],
-    lead: "Asegura a Mojo Train para tu local en el primer semestre de 2027 a precio de fin de año.",
+    lead: "Reserva antes del 31 de diciembre y llévate seis músicos a tu local por 360 €.",
     cta: "Elige tu fecha",
     price: "360 €",
     perShow: "por actuación",
